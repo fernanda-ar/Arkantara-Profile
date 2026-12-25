@@ -267,3 +267,12 @@ form small {
 .sup span {
   text-align: right;
 }
+
+/* Solusi */
+.solusi-sub {
+  text-align: center;
+  color: var(--body);
+  font-size: 17px;
+  max-width: 60ch;
+  margin: 12px auto 0;
+}

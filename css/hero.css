@@ -156,18 +156,19 @@
   font-weight: 700;
   margin-bottom: 20px;
 }
+
 /* Kotak info survei di bawah tombol */
 .hero p.survei-box {
   display: table;
-  margin: 20px 0 0;
-  padding: 12px 18px;
-  background: #fff;
-  color: var(--navy);
-  border: 2px solid var(--gold);
-  border-radius: 8px;
-  font-size: 15px;
-  font-weight: 700;
-  line-height: 1.4;
+  margin: 0 0 50px;
+  padding: 10px 16px;
+  background: rgba(15, 41, 64, 0.7);
+  color: #fff;
+  border-left: 5px solid var(--gold);
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.5;
 }
 @media (max-width: 900px) {
   .time .w {
@@ -225,5 +226,16 @@
   }
   .hero .copy {
     padding-bottom: 300px;
+  }
+}
+
+/* Ukuran Rumah */
+@media (min-width: 901px) {
+  .rumah {
+    transform-origin: 1150px 665px;
+    transform: translateX(40px) scale(0.8);
+  }
+  .pohon {
+    transform: translateX(80px);
   }
 }

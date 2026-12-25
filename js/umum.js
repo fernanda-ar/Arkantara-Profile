@@ -19,3 +19,25 @@ document.querySelector(".menu-btn").addEventListener("click", (e) => {
   b.setAttribute("aria-expanded", o);
   document.getElementById("menu").classList.toggle("open", o);
 });
+
+if (document.getElementById("solusi")) {
+  const tautan = [...document.querySelectorAll('nav a[href^="index.html"]')];
+
+  const tandaiMenu = () => {
+    let aktif = tautan[0]; // bawaan: Beranda
+
+    tautan.forEach((a) => {
+      const id = a.getAttribute("href").split("#")[1];
+      const bagian = id && document.getElementById(id);
+      if (bagian && bagian.getBoundingClientRect().top <= 150) aktif = a;
+    });
+
+    tautan.forEach((a) => {
+      if (a === aktif) a.setAttribute("aria-current", "page");
+      else a.removeAttribute("aria-current");
+    });
+  };
+
+  window.addEventListener("scroll", tandaiMenu, { passive: true });
+  tandaiMenu();
+}

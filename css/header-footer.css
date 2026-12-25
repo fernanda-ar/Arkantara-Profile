@@ -9,15 +9,15 @@ header {
 header .w {
   display: flex;
   align-items: center;
-  gap: 28px;
-  height: 80px;
+  gap: 20px;
+  height: 60px;
 }
 .logo {
   display: flex;
   align-items: center;
   gap: 10px;
   font-weight: 800;
-  font-size: 21px;
+  font-size: 35px;
   text-decoration: none;
   margin-right: auto;
   color: var(--charcoal);
@@ -42,7 +42,7 @@ nav a:hover {
   color: var(--blue);
 }
 header .btn {
-  min-height: 44px;
+  min-height: 50px;
   padding: 8px 18px;
 }
 footer {
