@@ -65,16 +65,13 @@
   }
 }
 @media (max-width: 720px) {
-  header .btn,
-  .hero .row {
+  header .btn {
     display: none;
   }
   footer .w {
     grid-template-columns: 1fr;
   }
-  footer {
-    padding-bottom: 110px;
-  }
+
   .cmp th,
   .cmp td {
     font-size: 14px;
@@ -83,25 +80,60 @@
   .spec b {
     font-size: 20px;
   }
-  .stick {
-    display: grid;
-    position: fixed;
-    inset: auto 0 0;
-    z-index: 9;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
-    background: #fff;
-    box-shadow: 0 -1px 0 var(--sky);
-  }
-  .stick .wa {
-    background: var(--green);
-    color: #fff;
-  }
+
 }
 @media (prefers-reduced-motion: reduce) {
   * {
     transition: none !important;
     scroll-behavior: auto !important;
+  }
+}
+@media (max-width: 720px) {
+  header {
+    transition: transform 0.3s;
+  }
+  header.sembunyi {
+    transform: translateY(-100%);
+  }
+}
+
+/* Tombol konsultasi di dalam menu hanya untuk ponsel dan tablet */
+nav a.nav-cta {
+  display: none;
+}
+
+@media (max-width: 1000px) {
+  header .w > .btn {
+    display: none;
+  }
+  nav a.nav-cta {
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+    background: var(--gold);
+    color: var(--navy);
+    border: 0;
+  }
+
+  /* Tombol menu: tiga garis horizontal */
+  .menu-btn {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    margin-left: auto;
+  }
+  header .menu-btn {
+    font-size: 0;
+  }
+  .menu-btn::before {
+    content: "";
+    width: 22px;
+    height: 2px;
+    background: var(--navy);
+    box-shadow:
+      0 -7px 0 var(--navy),
+      0 7px 0 var(--navy);
   }
 }

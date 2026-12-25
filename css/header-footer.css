@@ -48,12 +48,12 @@ header .btn {
 footer {
   background: var(--navy);
   color: #d5e0ea;
-  padding: 52px 0 40px;
+  padding: 24px 0 40px;
 }
 footer .w {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1.2fr;
-  gap: 32px;
+  gap: 8px;
 }
 footer b {
   display: block;
@@ -93,4 +93,28 @@ nav a[aria-current="page"] {
 }
 footer p {
   margin-top: 12px;
+}
+
+/* Menu footer 2 kolom */
+footer .w > div:nth-child(2) {
+  display: grid;
+  grid-template-columns: max-content max-content;
+  grid-template-rows: repeat(4, auto);
+  grid-auto-flow: column;
+  column-gap: 48px;
+  row-gap: 10px;
+  align-content: start;
+}
+footer .w > div:nth-child(2) b {
+  grid-column: 1 / -1;
+  grid-row: 1;
+}
+footer .w > div:nth-child(2) br {
+  display: none;
+}
+
+/* Jarak Nomor WhatsApp footer */
+.kontak-wa {
+  display: block;
+  margin-top: 10px;
 }

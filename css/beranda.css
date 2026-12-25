@@ -214,6 +214,17 @@ form small {
 #langkah h2 {
   text-align: center;
 }
+
+/* Solusi */
+.solusi-sub {
+  text-align: center;
+  color: var(--body);
+  font-size: 17px;
+  max-width: 60ch;
+  margin: 12px auto 0;
+}
+
+/* Gambar Solusi */
 .sol {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -222,14 +233,17 @@ form small {
 }
 .sol article {
   border: 1px solid var(--sky);
-  border-top: 6px solid var(--blue);
-  border-radius: 12px;
+  border-top: 10px solid var(--blue);
+  border-radius: 15px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
 }
 .sol article:nth-child(2) {
   border-top-color: var(--navy);
+}
+.sol article:nth-child(3) {
+  border-top-color: var(--gold);
 }
 .sol .art {
   width: 100%;
@@ -268,11 +282,44 @@ form small {
   text-align: right;
 }
 
-/* Solusi */
-.solusi-sub {
+/* Tautan Hitung */
+.sol a.more {
+  font-family: "DejaVu Sans", Verdana, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--blue-hover);
+  text-decoration: none;
+}
+.sol a.more::after {
+  content: " ->";
+}
+.sol a.more:hover {
+  color: var(--navy);
+}
+
+/* ArkaHome: hemat saja, atau hemat dan tetap menyala? */
+.cmp h2,
+.cmp p {
   text-align: center;
-  color: var(--body);
-  font-size: 17px;
-  max-width: 60ch;
-  margin: 12px auto 0;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Tabel Center */
+.cmp table th,
+.cmp table td {
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* Kolom On-grid style*/
+.cmp table tr > :nth-child(2) {
+  background: var(--sky);
+  color: var(--navy);
+}
+
+/* Kolom Hybrid + baterai style */
+.cmp table tr > :nth-child(3) {
+  background: var(--navy);
+  color: #fff;
 }

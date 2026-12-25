@@ -41,3 +41,29 @@ if (document.getElementById("solusi")) {
   window.addEventListener("scroll", tandaiMenu, { passive: true });
   tandaiMenu();
 }
+
+// Tampilan Mobile header muncul saat naik
+{
+  const header = document.querySelector("header");
+  let posisiLama = window.scrollY;
+
+  window.addEventListener(
+    "scroll",
+    () => {
+      const posisi = window.scrollY;
+      const menuTerbuka = document.getElementById("menu").classList.contains("open");
+      const turun = posisi > posisiLama && posisi > 80;
+
+      header.classList.toggle("sembunyi", turun && !menuTerbuka);
+      posisiLama = posisi;
+    },
+    { passive: true },
+  );
+}
+
+// Tutup menu ponsel setelah tautan dipilih
+document.getElementById("menu").addEventListener("click", (e) => {
+  if (!e.target.closest("a")) return;
+  e.currentTarget.classList.remove("open");
+  document.querySelector(".menu-btn").setAttribute("aria-expanded", "false");
+});
