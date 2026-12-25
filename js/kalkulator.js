@@ -26,7 +26,7 @@
   $("seg").innerHTML = Object.keys(T)
     .map(
       (k, i) =>
-        `<label><input type="radio" name="j" id="j${k}" value="${k}" ${i ? "" : "checked"}><span>${k}</span></label>`,
+        `<label><input type="radio" name="j" id="j${k}" value="${k}" ${i ? "" : "checked"}><span>${k=== "Pabrik" ? "Industri" : k}</span></label>`,
     )
     .join("");
   const LD = [

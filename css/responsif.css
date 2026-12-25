@@ -137,3 +137,14 @@ nav a.nav-cta {
       0 7px 0 var(--navy);
   }
 }
+
+/* Tombol menu: ikon di tengah, tanpa bingkai */
+@media (max-width: 1000px) {
+  header .menu-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    background: transparent;
+  }
+}
