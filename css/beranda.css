@@ -1,0 +1,269 @@
+/* Keunggulan, solusi, perbandingan, langkah, FAQ, form survei */
+.trust {
+  padding-block: 26px;
+  background: var(--ice);
+  border-bottom: 1px solid var(--sky);
+}
+.trust .w {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px 32px;
+  text-align: center;
+}
+.trust b {
+  display: block;
+}
+.trust span {
+  font-size: 15px;
+  color: var(--body);
+}
+.cmp {
+  background: var(--ice);
+}
+.cmp table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 36px 0 28px;
+  background: #fff;
+  overflow: hidden;
+  table-layout: fixed;
+  border-radius: 12px;
+}
+.cmp th,
+.cmp td {
+  text-align: left;
+  vertical-align: top;
+  padding: 16px clamp(10px, 2vw, 28px);
+  border-bottom: 1px solid var(--line);
+}
+.cmp thead th {
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+.cmp thead th:nth-child(3) {
+  background: var(--blue);
+  color: #fff;
+}
+.cmp tbody th {
+  font-weight: 600;
+  color: var(--body);
+  width: 24%;
+}
+.cmp thead th:first-child {
+  width: 24%;
+}
+.cmp td:nth-child(3) {
+  font-weight: 600;
+  background: var(--sky);
+}
+.cmp tr:last-child > * {
+  border-bottom: 0;
+}
+.steps {
+  list-style: none;
+  margin: 44px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 0;
+  counter-reset: n;
+  text-align: center;
+}
+.steps li {
+  position: relative;
+  padding: 0 14px;
+  counter-increment: n;
+}
+.steps li::before {
+  border-radius: 50%;
+  content: counter(n);
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  top: 0;
+  left: 0;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 14px;
+  background: var(--blue);
+  color: #fff;
+  font-weight: 800;
+  border: 0;
+}
+.steps li:last-child::before {
+  background: var(--gold);
+  color: var(--navy);
+}
+.steps p {
+  color: var(--body);
+  margin: 8px 0 12px;
+}
+.steps small {
+  font-size: 15px;
+  font-weight: 600;
+  display: block;
+}
+.two {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 48px;
+}
+details {
+  border-bottom: 1px solid var(--line);
+  border: 1px solid var(--sky);
+  border-radius: 8px;
+  margin-bottom: 10px;
+  padding-inline: 16px;
+}
+summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 18px 40px 18px 0;
+  list-style: none;
+  position: relative;
+  font-size: 16px;
+  padding-block: 14px;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary::after {
+  content: "+";
+  position: absolute;
+  right: 6px;
+  top: 10px;
+  font-size: 28px;
+  font-weight: 500;
+  color: var(--blue);
+}
+details[open] summary::after {
+  content: "–";
+}
+details p {
+  color: var(--body);
+  padding: 0 24px 20px 0;
+  max-width: 66ch;
+}
+.sup {
+  margin-top: 0;
+}
+.sup p {
+  color: var(--body);
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  border: 1px solid var(--sky);
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+}
+.sup b {
+  display: block;
+  color: var(--blue);
+}
+.sv {
+  background: var(--blue);
+  color: #fff;
+}
+.sv .two {
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+.sv p {
+  font-size: 18px;
+  margin-top: 16px;
+  max-width: 44ch;
+}
+form {
+  background: #fff;
+  padding: clamp(22px, 3vw, 38px);
+  display: grid;
+  gap: 16px;
+  color: var(--navy);
+  border-radius: 12px;
+}
+.f label {
+  font-weight: 700;
+  display: block;
+  margin-bottom: 6px;
+}
+form .btn {
+  background: var(--gold);
+  color: var(--navy);
+}
+form .btn:hover {
+  background: var(--gold-2);
+  color: var(--navy);
+}
+form small {
+  font-size: 14px;
+  color: var(--body);
+}
+#ready:not(:empty) {
+  background: var(--sky);
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 15px;
+}
+.stick {
+  display: none;
+}
+#solusi h2,
+#langkah h2 {
+  text-align: center;
+}
+.sol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 32px;
+}
+.sol article {
+  border: 1px solid var(--sky);
+  border-top: 6px solid var(--blue);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.sol article:nth-child(2) {
+  border-top-color: var(--navy);
+}
+.sol .art {
+  width: 100%;
+  background: var(--ice);
+}
+.sol article > div {
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  flex: 1;
+}
+.sol h3 {
+  color: var(--blue);
+  font-size: 26px;
+}
+.sol p {
+  color: var(--body);
+}
+.sol a {
+  font-weight: 700;
+}
+.sol .more {
+  margin-top: auto;
+}
+.steps li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 23px;
+  left: 50%;
+  width: 100%;
+  border-top: 3px dashed var(--blue);
+}
+.sup span {
+  text-align: right;
+}

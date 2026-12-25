@@ -1,0 +1,200 @@
+/* Halaman kalkulator */
+.calc {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  margin-top: 36px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 0 0 1px var(--line);
+  border-radius: 12px;
+  padding: 12px;
+  gap: 12px;
+}
+.in,
+.out {
+  padding: clamp(22px, 3.2vw, 44px);
+}
+.out {
+  color: #fff;
+  background: var(--navy);
+  border-radius: 10px;
+}
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0 0 22px;
+}
+legend,
+.in label {
+  font-weight: 700;
+  padding: 0;
+  display: block;
+  margin-bottom: 8px;
+}
+.seg {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.seg label {
+  margin: 0;
+  position: relative;
+}
+.seg input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+}
+.seg span {
+  display: grid;
+  place-items: center;
+  height: 48px;
+  border-radius: 10px;
+  background: var(--sky);
+  cursor: pointer;
+}
+.seg input:checked + span {
+  background: var(--navy);
+  color: #fff;
+}
+.seg input:focus-visible + span {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+.g {
+  margin-bottom: 20px;
+}
+.lr {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.lr label {
+  margin: 0;
+}
+.lr output {
+  font-weight: 800;
+  font-size: 20px;
+  white-space: nowrap;
+  color: var(--blue);
+}
+.hint {
+  font-size: 14px;
+  color: var(--body);
+}
+#save {
+  font-size: clamp(42px, 5.4vw, 68px);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+  display: block;
+  margin: 4px 0;
+}
+.bars {
+  margin: 26px 0;
+  display: grid;
+  gap: 12px;
+  font-size: 15px;
+}
+.bars div div {
+  display: flex;
+  justify-content: space-between;
+}
+.bars i {
+  display: block;
+  height: 20px;
+  border-radius: 5px;
+  margin-top: 4px;
+  background: #fff;
+  transition: width 0.25s;
+}
+.bars #b2 {
+  background: var(--gold);
+}
+.spec {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 16px;
+  justify-content: space-between;
+  margin: 0 0 26px;
+}
+.spec b {
+  white-space: nowrap;
+  display: block;
+  font-size: 24px;
+  line-height: 1.2;
+}
+.spec span {
+  font-size: 14px;
+}
+.out .btn {
+  width: 100%;
+}
+.out .note {
+  font-size: 14px;
+  margin-top: 16px;
+  line-height: 1.5;
+}
+.seg.two2 {
+  grid-template-columns: 1fr 1fr;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chips label {
+  position: relative;
+  margin: 0;
+  font-weight: 600;
+  font-size: 15px;
+}
+.chips input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+}
+.chips span {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1.5px solid #7a8ca0;
+  cursor: pointer;
+}
+.chips input:checked + span {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}
+.chips input:focus-visible + span {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+.bk {
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin-bottom: 22px;
+  font-size: 15px;
+  line-height: 1.5;
+  background: var(--blue);
+}
+.bk b {
+  display: block;
+  font-size: 24px;
+  line-height: 1.25;
+}
+[hidden] {
+  display: none !important;
+}
+#kalkulator {
+  background: var(--ice);
+}
+#kalkulator h1 {
+  font-size: clamp(30px, 4vw, 44px);
+}
+.out > span:first-child {
+  color: var(--gold);
+  font-weight: 700;
+}
