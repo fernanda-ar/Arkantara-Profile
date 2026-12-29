@@ -19,6 +19,7 @@
     <link rel="stylesheet" href="css/responsif.css" />
   </head>
   <body>
+
     <!-- HEADER -->
     <header>
       <div class="w">
@@ -31,14 +32,15 @@
         </button>
         <nav id="menu" aria-label="Menu utama">
           <a href="index.html" aria-current="page">Beranda</a><a href="index.html#solusi">Solusi</a
-          ><a href="index.html#langkah">Cara Pasang</a><a href="index.html#edukasi">Edukasi</a
+          ><a href="index.html#langkah">Cara Pasang</a
           ><a href="kalkulator.html">Kalkulator</a><a href="proyek.html">Proyek</a
-          ><a class="btn nav-cta" href="#survei">Konsultasi gratis</a>
+          ><a href="faq.html">FAQ</a><a class="btn nav-cta" href="#survei">Konsultasi gratis</a>
         </nav>
         <a class="btn" href="index.html#survei">Konsultasi Gratis</a>
       </div>
     </header>
     <main>
+
       <!-- HERO -->
       <div class="hero">
         <div class="heroin">
@@ -198,9 +200,11 @@
               </div>
               <button type="button" id="padam" aria-pressed="false">Coba Saat PLN Padam</button>
             </div>
+
+            <!-- Slider Waktu -->
             <div class="sl">
               <label for="jam">Geser slider waktu, lihat panel bekerja</label
-              ><input type="range" id="jam" min="5" max="20" step="0.25" value="10" />
+              ><input type="range" id="jam" min="5" max="20" step="0.25" value="5" autocomplete="off" />
             </div>
             <div class="k">Pukul <b id="t"></b></div>
             <div class="k">Panel 5 kWp <b id="kw"></b></div>
@@ -227,7 +231,7 @@
           <p class="solusi-sub">Tidak perlu bingung istilah teknis, cukup pilih jenis bangunan Anda</p>
           <div class="sol">
             <article>
-              <img class="art" src="assets/images/solusi-arkahome.svg" alt="Ilustrasi ArkaHome" />
+              <img class="art" src="assets/images/ArkaHome.svg" alt="Ilustrasi ArkaHome" />
               <div>
                 <h3>ArkaHome</h3>
                 <b>Rumah Tinggal</b>
@@ -239,7 +243,7 @@
               </div>
             </article>
             <article>
-              <img class="art" src="assets/images/solusi-arkabiz.svg" alt="Ilustrasi ArkaBiz" />
+              <img class="art" src="assets/images/ArkaBiz.svg" alt="Ilustrasi ArkaBiz" />
               <div>
                 <h3>ArkaBiz</h3>
                 <b>Ruko, Kafe, dan Kantor</b>
@@ -251,7 +255,7 @@
               </div>
             </article>
             <article>
-              <img class="art" src="assets/images/solusi-arkaind.svg" alt="Ilustrasi ArkaInd" />
+              <img class="art" src="assets/images/ArkaInd.svg" alt="Ilustrasi ArkaInd" />
               <div>
                 <h3>ArkaInd</h3>
                 <b>Pabrik dan Gudang</b>
@@ -262,6 +266,16 @@
                 <a class="more" href="kalkulator.html?jenis=pabrik">Hitung untuk industri</a>
               </div>
             </article>
+            <article>
+              <img class="art" src="assets/images/ArkaElectric.svg" alt="Ilustrasi ArkaElectric" />
+              <div>
+                <h3>ArkaElectric</h3>
+                <b>Electrical</b>
+                <p>
+                  Panel listrik dan desain kelistrikan dari satu tim                  
+                </p>
+                <a class="more" href="#survei">Jadwalkan survei</a>
+              </div>
           </div>
         </div>
       </section>
@@ -327,6 +341,41 @@
         </div>
       </section>
 
+      <!-- Layanan -->
+      <section id="layanan">
+        <div class="w">
+          <h2>Layanan Pendukung dan Inovasi</h2>
+          <div class="sol">
+            <article>
+              <img class="art" src="assets/images/ArkaPermit.svg" alt="Layanan ArkaPermit" />
+              <div>
+                <h3>ArkaPermit</h3>
+                <b>Perizinan PLTS</b>
+                <p>Pengurusan kuota PLN, SLO, dan IUPTLS.</p>
+              </div>
+            </article>
+
+            <article>
+              <img class="art" src="assets/images/ArkaCare.svg" alt="Layanan ArkaCare" />
+              <div>
+                <h3>ArkaCare</h3>
+                <b>Perawatan</b>
+                <p>Cuci panel, inspeksi, dan perawatan berkala.</p>
+            </div>
+            </article>
+
+            <article>
+              <img class="art" src="assets/images/ArkaTech.svg" alt="Layanan ArkaTech" />
+              <div>
+                <h3>ArkaTech</h3>
+                <b>Produk inovasi</b>
+                <p>Solar Learning Module, pompa air dan lampu jalan tenaga surya, serta pengisi daya EV.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <!-- LANGKAH PEMASANGAN -->
       <section id="langkah">
         <div class="w">
@@ -353,77 +402,6 @@
               <small>Anda terima: akses pantau dan garansi</small>
             </li>
           </ol>
-        </div>
-      </section>
-
-      <!-- LAYANAN DAN FAQ -->
-      <section id="edukasi">
-        <div class="w two">
-          <div class="sup">
-            <h2>Layanan Pendukung dan Inovasi</h2>
-            <p><b>ArkaPermit</b><span>Kuota PLN, SLO, dan IUPTLS</span></p>
-            <p><b>ArkaCare</b><span>Cuci panel, inspeksi, dan perawatan</span></p>
-            <p><b>Solar Learning Module</b><span>Alat latih PLTS untuk kampus dan SMK</span></p>
-            <p><b>PATS, PJUTS, dan EV</b><span>Pompa air, lampu jalan, dan pengisi daya</span></p>
-          </div>
-          <div>
-            <h2>Yang Paling Sering Ditanyakan</h2>
-            <details>
-              <summary>Apakah listrik tetap menyala saat PLN padam?</summary>
-              <p>
-                Sistem on-grid biasa ikut mati saat PLN padam, demi keselamatan petugas yang
-                memperbaiki jaringan. ArkaHome Hybrid memutus sambungan ke PLN secara otomatis, lalu
-                tetap memasok alat pilihan Anda dari baterai dan panel.
-              </p>
-            </details>
-            <details>
-              <summary>Berapa lama baterai bertahan saat padam?</summary>
-              <p>
-                Tergantung alat yang dinyalakan. Baterai 5 kWh kira-kira cukup 6 sampai 13 jam untuk
-                lampu, WiFi, kulkas, TV, dan dua kipas. Dengan AC menyala, waktunya jauh lebih
-                pendek. Coba kombinasinya di kalkulator.
-              </p>
-            </details>
-            <details>
-              <summary>Apakah sistem hybrid tetap perlu izin PLN?</summary>
-              <p>
-                Ya, selama masih tersambung ke jaringan PLN. Permen ESDM 2/2024 berlaku untuk sistem
-                yang menyalurkan maupun tidak menyalurkan listrik ke PLN, dan memperbolehkan
-                baterai. Pengurusannya dibantu ArkaPermit.
-              </p>
-            </details>
-            <details>
-              <summary>Apakah kelebihan listrik bisa dijual ke PLN?</summary>
-              <p>
-                Tidak untuk pemasangan baru. Sejak Permen ESDM 2/2024, listrik yang mengalir ke PLN
-                tidak lagi mengurangi tagihan. Karena itu ukuran sistem kami sesuaikan dengan
-                pemakaian siang Anda, bukan sebesar mungkin.
-              </p>
-            </details>
-            <details>
-              <summary>Berapa lama umur panel dan garansinya?</summary>
-              <p>
-                Panel umumnya bergaransi kinerja sekitar 25 tahun, sedangkan inverter lebih pendek
-                dan mungkin perlu diganti sekali. Masa pastinya mengikuti kartu garansi merek yang
-                tercantum di penawaran.
-              </p>
-            </details>
-            <details>
-              <summary>Apakah atap genteng atau spandek aman?</summary>
-              <p>
-                Umumnya bisa, dengan dudukan yang berbeda untuk tiap jenis atap. Kekuatan rangka
-                diperiksa saat survei. Jika perlu diperkuat, Anda tahu sebelum menandatangani apa
-                pun.
-              </p>
-            </details>
-            <details>
-              <summary>Bagaimana saat hujan atau mendung?</summary>
-              <p>
-                Panel tetap menghasilkan, hanya lebih sedikit, dan kekurangannya otomatis diambil
-                dari PLN. Kalkulator di atas memakai rata-rata harian, bukan hari paling cerah.
-              </p>
-            </details>
-          </div>
         </div>
       </section>
 
@@ -480,12 +458,10 @@
         <div>
           <b>Menu</b><a href="index.html">Beranda</a><br /><a href="index.html#solusi">Solusi</a
           ><br /><a href="kalkulator.html">Kalkulator</a><br /><a href="proyek.html">Proyek</a
-          ><br /><a href="index.html#langkah">Cara pasang</a><br /><a href="index.html#edukasi"
-            >Edukasi</a
-          >
+          ><br /><a href="faq.html">FAQ</a><a href="index.html#langkah">Cara pasang</a>
         </div>
         <div>
-          <b>Kantor Malang</b>Jl. Khaudul Ulum No. 60, Tlogowaru, Kota Malang, Jawa Timur 65133
+          <b>Kantor Malang</b>De Panorama Square C-1, Purwodadi, Blimbing, Kota Malang, Jawa Timur, 65125
           <span class="kontak-wa">WhatsApp: +62 851 1774 5309</span>
         </div>
         <small>© 2026 PT Arkanata Nusantara</small>

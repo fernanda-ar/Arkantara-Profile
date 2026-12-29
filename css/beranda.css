@@ -312,7 +312,7 @@ form small {
   vertical-align: middle;
 }
 
-/* Kolom On-grid style*/
+/* Kolom On-grid style */
 .cmp table tr > :nth-child(2) {
   background: var(--sky);
   color: var(--navy);
@@ -322,4 +322,27 @@ form small {
 .cmp table tr > :nth-child(3) {
   background: var(--navy);
   color: #fff;
+}
+
+/* Gambar Solusi Seragam */
+.sol .art {
+  aspect-ratio: auto;
+  object-fit: cover;
+}
+
+/* ArkaElectric Center */
+@media (min-width: 1001px) {
+  .sol article:nth-child(4) {
+    grid-column: 2;
+  }
+}
+
+/* Layanan Pendukung Style */
+#layanan {
+  padding-bottom: 0;
+}
+#layanan h2 {
+  text-align: center;
+  font-size: clamp(26px, 3vw, 32px);
+  margin-bottom: 24px;
 }

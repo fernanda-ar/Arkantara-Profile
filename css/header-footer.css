@@ -77,7 +77,7 @@ footer small {
 }
 .logo small {
   display: block;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 600;
 }
 .logo-img {
@@ -117,4 +117,28 @@ footer .w > div:nth-child(2) br {
 .kontak-wa {
   display: block;
   margin-top: 10px;
+}
+
+/* Arkantara header Size (Header) */
+header .logo,
+footer .logo {
+  font-size: 18px;
+}
+
+/* Inovasi Teknologi dan Energi Untuk Nusantara Size (Header) */
+header .logo small,
+footer .logo small {
+  font-size: 9px;
+}
+
+/* Size for Mobile */
+@media (max-width: 720px) {
+  header .logo,
+  footer .logo {
+    font-size: 18px;
+  }
+  header .logo small,
+  footer .logo small {
+    font-size: 9px;
+  }
 }
