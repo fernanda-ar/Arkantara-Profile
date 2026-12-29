@@ -68,3 +68,248 @@
   .pj-grid { grid-template-columns: minmax(0, 1fr); }
   .pj-angka, .pj-info { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Filter kategori dalam satu kapsul sky tint */
+.pj-filter {
+  width: fit-content;
+  max-width: calc(100% - 32px);
+  margin-inline: auto;
+  padding: 3px;
+  gap: 1px;
+  background: var(--sky);
+  border-radius: 30px;
+}
+
+.pj-filter button {
+  background: transparent;
+  border-color: transparent;
+}
+
+.pj-filter button:not(.aktif):hover {
+  background: #fff;
+}
+
+/* Dampak: keterangan dan ikon */
+.pj-dampak h2 {
+  margin-bottom: 5px;
+  font-size: 36px;
+}
+.pj-ket {
+  margin: 0 0 20px;
+  color: var(--sky);
+  font-size: 16px;
+}
+.pj-angka p {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  background: rgba(23, 92, 152, 0.25);
+}
+.pj-angka svg {
+  width: 34px;
+  height: 34px;
+  flex: none;
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (max-width: 680px) {
+  .pj-angka {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pj-dampak h2 {
+    font-size: 24px;
+  }
+  .pj-ket {
+    font-size: 12px;
+  }
+}
+
+/* Label kategori dan sistem pada kartu lebih tebal */
+.pj-tag i,
+.pj-tag em {
+  font-weight: 800;
+}
+
+/* Gambar kartu mengikuti tinggi teks */
+.pj-card {
+  position: relative;
+  min-height: 120px;
+  padding-left: 146px;
+}
+
+.pj-card img {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 120px;
+  height: calc(100% - 24px);
+  object-fit: cover;
+}
+
+/* Teks di bawah judul ajakan */
+.pj-ajakan h2 {
+  margin-bottom: 6px;
+}
+.pj-ajakan-ket {
+  margin: 0 0 8px;
+  font-size: 16px;
+  color: var(--sky);
+}
+
+/* Galeri: label di atas foto, bilah foto transparan */
+.pj-galeri {
+  position: relative;
+  min-height: 440px;
+}
+.pj-galeri > img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+.pj-lokasi,
+.pj-status {
+  position: absolute;
+  top: 14px;
+  padding: 5px 12px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.75);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.pj-lokasi {
+  left: 14px;
+  color: var(--navy);
+}
+.pj-status {
+  right: 14px;
+  color: var(--green);
+}
+.pj-galeri > div {
+  position: absolute;
+  inset: auto 0 0;
+  background: rgba(15, 41, 64, 0.45);
+}
+.pj-galeri button {
+  position: relative;
+}
+.pj-galeri button img {
+  width: 150px;
+  height: 82px;
+}
+.pj-galeri button span {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 14px 8px 5px;
+  border-radius: 0 0 6px 6px;
+  background: linear-gradient(transparent, rgba(15, 41, 64, 0.95));
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  text-align: left;
+}
+
+@media (max-width: 680px) {
+  .pj-galeri {
+    min-height: 320px;
+  }
+  .pj-galeri button img {
+    width: 110px;
+    height: 66px;
+  }
+  .pj-status {
+    top: 48px;
+    right: auto;
+    left: 14px;
+  }
+}
+
+/* Kotak info proyek dengan ikon berwarna */
+.pj-info p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--ice);
+}
+.pj-info svg {
+  width: 26px;
+  height: 26px;
+  flex: none;
+  fill: none;
+  stroke: var(--warna);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.pj-info b {
+  color: var(--teks, var(--warna));
+  line-height: 1.35;
+}
+.pj-info .emas {
+  --warna: var(--gold);
+  --teks: #a85f00;
+}
+.pj-info .merah {
+  --warna: #c62828;
+}
+.pj-info .hijau {
+  --warna: var(--green);
+}
+.pj-info .biru {
+  --warna: var(--blue);
+}
+
+/* Tombol pindah proyek */
+.pj-baris {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 32px 0 16px;
+}
+.pj-baris .pj-judul {
+  margin: 0;
+}
+.pj-baris .pj-panah {
+  display: flex;
+  gap: 8px;
+}
+.pj-baris .pj-panah a {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid var(--sky);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--navy);
+  font-size: 24px;
+  line-height: 1;
+  text-decoration: none;
+}
+.pj-baris .pj-panah a:hover {
+  background: var(--navy);
+  color: #fff;
+}
+
+@media (max-width: 680px) {
+  .pj-teks {
+    padding: 16px;
+  }
+  .pj-info {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pj-teks .btn {
+    display: block;
+    text-align: center;
+  }
+  .pj-baris .pj-judul {
+    font-size: 18px;
+  }
+}
