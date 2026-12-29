@@ -351,3 +351,14 @@ form small {
 .sol .art {
   height: auto;
 }
+
+/* Gambar ArkaElectric mengarah ke https://electric.arkanatanusantara.com/ */
+.sol article:has(.ke-arkaelectric) {
+  position: relative;
+  cursor: pointer;
+}
+.sol a.ke-arkaelectric::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+}

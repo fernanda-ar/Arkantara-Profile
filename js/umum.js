@@ -67,3 +67,15 @@ document.getElementById("menu").addEventListener("click", (e) => {
   e.currentTarget.classList.remove("open");
   document.querySelector(".menu-btn").setAttribute("aria-expanded", "false");
 });
+
+// Floating WhatsApp Button
+{
+  const tombol = document.createElement("a");
+  tombol.className = "wa-float";
+  tombol.href = wa("Halo Arkantara, saya ingin bertanya tentang PLTS atap.");
+  tombol.target = "_blank";
+  tombol.rel = "noopener";
+  tombol.setAttribute("aria-label", "Chat WhatsApp Arkantara");
+  tombol.innerHTML = '<img src="assets/images/WhatsApp.webp" alt="WA">';
+  document.body.appendChild(tombol);
+}

@@ -142,3 +142,43 @@ footer .logo small {
     font-size: 9px;
   }
 }
+
+/* Floating WhatsApp Button */
+.wa-float {
+  position: fixed;
+  right: 20px;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--green);
+  color: #fff;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+.wa-float img {
+  width: 30px;
+  height: 30px;
+}
+.wa-float:hover {
+  transform: scale(1.08);
+}
+
+@media (max-width: 720px) {
+  .wa-float {
+    right: 14px;
+    width: 46px;
+    height: 46px;
+  }
+  .wa-float img {
+    width: 26px;
+    height: 26px;
+  }
+  footer {
+    padding-bottom: 80px; /* agar teks footer tidak tertutup */
+  }
+}
